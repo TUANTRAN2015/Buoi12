@@ -1,0 +1,14 @@
+E:\DONET07\B12\buoi12\obj\Debug\net10.0\buoi12.GeneratedMSBuildEditorConfig.editorconfig
+E:\DONET07\B12\buoi12\obj\Debug\net10.0\buoi12.AssemblyInfoInputs.cache
+E:\DONET07\B12\buoi12\obj\Debug\net10.0\buoi12.AssemblyInfo.cs
+E:\DONET07\B12\buoi12\obj\Debug\net10.0\buoi12.csproj.CoreCompileInputs.cache
+E:\DONET07\B12\buoi12\bin\Debug\net10.0\buoi12.exe
+E:\DONET07\B12\buoi12\bin\Debug\net10.0\buoi12.deps.json
+E:\DONET07\B12\buoi12\bin\Debug\net10.0\buoi12.runtimeconfig.json
+E:\DONET07\B12\buoi12\bin\Debug\net10.0\buoi12.dll
+E:\DONET07\B12\buoi12\bin\Debug\net10.0\buoi12.pdb
+E:\DONET07\B12\buoi12\obj\Debug\net10.0\buoi12.dll
+E:\DONET07\B12\buoi12\obj\Debug\net10.0\refint\buoi12.dll
+E:\DONET07\B12\buoi12\obj\Debug\net10.0\buoi12.pdb
+E:\DONET07\B12\buoi12\obj\Debug\net10.0\buoi12.genruntimeconfig.cache
+E:\DONET07\B12\buoi12\obj\Debug\net10.0\ref\buoi12.dll
